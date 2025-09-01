@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import  "tw-animate-css" ;
+
+
+.bar{
+    scrollbar-color: #0f0f0f #ddd6 ;
+}
