@@ -2,8 +2,7 @@ import React from 'react'
 import { Chat } from './chat'
 import { ButtonTheme } from '../UI/buttontheme'
 import { About } from '../about/about'
-import { Suspense } from 'react'
-import { CircularProgress } from '@mui/material'
+
 export const Chatbox = () => {
   //Hice esto asi porque tenia una estructura como ya preparada mentalmente,
   //pero cuando lo fui desarrollando se volvio un desorden y tuve que hacerlo 
